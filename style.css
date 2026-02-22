@@ -1,0 +1,14 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+    padding:0;
+}
+#card-adjust{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    gap:30px;
+}
+.tech{
+    visibility: hidden;
+}
